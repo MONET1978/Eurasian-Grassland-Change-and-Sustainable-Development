@@ -9,4 +9,6 @@ npm run dev
 
 打开 http://localhost:5173/#explore 。如使用其他 Python 环境，使用该环境运行准备脚本，并通过 `EGDO_PYTHON` 指定服务端查询使用的 Python 路径。
 
-准备脚本将最近邻重采样后的显示图和元数据写入 `.local/`。地图图例沿用 QGIS 样式中的类名和颜色，点击地图读取 TIFF 原始像元。数据及显示衍生文件仅用于本地预览。
+准备脚本将最近邻重采样后的显示图与元数据写入 `public/data/`，页面直接静态读取，因此同一份文件也可部署到 GitHub Pages。地图图例沿用 QGIS 样式中的类名和颜色；点击地图在浏览器内按显示预览查表，分辨率约 3 km，不依赖 Python 服务。原始 TIFF 仍只保存在本地 `data/`，不进入版本库。
+
+部署到 GitHub Pages：推送仓库后，在 Settings → Pages 选择 Deploy from a branch、分支 `main`、目录 `/ (root)`，站点地址为 `https://<用户名>.github.io/<仓库名>/`。

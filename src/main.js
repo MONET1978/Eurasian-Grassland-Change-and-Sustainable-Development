@@ -145,7 +145,7 @@ function buildCasePhoto(photo){
  const figure=document.createElement('figure');
  figure.className='map-case-photo';
  const image=document.createElement('img');
- image.src='/public/images/cases/'+photo.file;
+ image.src='public/images/cases/'+photo.file;
  image.alt=photo.alt;
  image.decoding='async';
  const caption=document.createElement('figcaption');
@@ -293,16 +293,51 @@ function enableAtlasWheelHandoff(){
  });
 }
 
+const mercatorY=lat=>Math.log(Math.tan(Math.PI/4+lat*Math.PI/360));
+let previewLookup=null;
+async function loadPreviewLookup(){
+ if(previewLookup)return previewLookup;
+ const image=new Image();
+ image.src='public/data/classification.png';
+ await image.decode();
+ const canvas=document.createElement('canvas');
+ canvas.width=image.naturalWidth;canvas.height=image.naturalHeight;
+ const context=canvas.getContext('2d',{willReadFrequently:true});
+ context.drawImage(image,0,0);
+ const pixels=context.getImageData(0,0,canvas.width,canvas.height).data;
+ const byColor=new Map();
+ for(const entry of metadata.palette){
+  const key=(parseInt(entry.color.slice(1,3),16)<<16)|(parseInt(entry.color.slice(3,5),16)<<8)|parseInt(entry.color.slice(5,7),16);
+  byColor.set(key,entry.code);
+ }
+ previewLookup={width:canvas.width,height:canvas.height,pixels,byColor};
+ return previewLookup;
+}
+async function queryPreviewPixel(lng,lat){
+ const lookup=await loadPreviewLookup();
+ const [west,south,east,north]=metadata.bounds;
+ if(lng<west||lng>east||lat<south||lat>north)return{code:null,status:'outside_extent'};
+ const x=(lng-west)/(east-west);
+ const y=(mercatorY(north)-mercatorY(lat))/(mercatorY(north)-mercatorY(south));
+ const column=Math.min(lookup.width-1,Math.max(0,Math.floor(x*lookup.width)));
+ const row=Math.min(lookup.height-1,Math.max(0,Math.floor(y*lookup.height)));
+ const offset=(row*lookup.width+column)*4;
+ if(lookup.pixels[offset+3]===0)return{code:null,status:'nodata'};
+ const key=(lookup.pixels[offset]<<16)|(lookup.pixels[offset+1]<<8)|lookup.pixels[offset+2];
+ const code=lookup.byColor.get(key);
+ return code===undefined?{code:null,status:'unmapped'}:{code,status:'display_preview'};
+}
+
 async function startMap(){
  try{
-  const response=await fetch('/api/classification/metadata');
+  const response=await fetch('public/data/classification.json');
   if(!response.ok)throw new Error('Classification metadata unavailable');
   metadata=await response.json();
   const legend=document.querySelector('.legend');legend.replaceChildren();
   for(const entry of metadata.palette){const row=document.createElement('div');const swatch=document.createElement('i');swatch.style.background=entry.color;row.append(swatch,document.createTextNode(entry.code+' · '+entry.label));legend.append(row);}
   document.querySelector('#legend-search').addEventListener('input',e=>{const q=e.target.value.toLowerCase();for(const row of legend.children)row.hidden=!row.textContent.toLowerCase().includes(q);});
   if(!window.maplibregl)throw new Error('Map engine unavailable');
-  map=new maplibregl.Map({container:'map',center:regions.eurasia.center,zoom:2.2,maxZoom:10,attributionControl:false,style:{version:8,sources:{countries:{type:'geojson',data:'/public/data/natural-earth-countries.geojson'}},layers:[{id:'water',type:'background',paint:{'background-color':'#14242d'}},{id:'land',type:'fill',source:'countries',paint:{'fill-color':'#37484c'}},{id:'boundaries',type:'line',source:'countries',paint:{'line-color':'#94a7a8','line-width':.6,'line-opacity':.37}}]}});
+  map=new maplibregl.Map({container:'map',center:regions.eurasia.center,zoom:2.2,maxZoom:10,attributionControl:false,style:{version:8,sources:{countries:{type:'geojson',data:'public/data/natural-earth-countries.geojson'}},layers:[{id:'water',type:'background',paint:{'background-color':'#14242d'}},{id:'land',type:'fill',source:'countries',paint:{'fill-color':'#37484c'}},{id:'boundaries',type:'line',source:'countries',paint:{'line-color':'#94a7a8','line-width':.6,'line-opacity':.37}}]}});
   enableAtlasWheelHandoff();
   map.addControl(new maplibregl.NavigationControl({showCompass:false}));
   map.addControl(new maplibregl.AttributionControl({customAttribution:'Natural Earth · Project classification',compact:true}));
@@ -311,7 +346,7 @@ async function startMap(){
    const [west,south,east,north]=metadata.bounds;
    showRegion(activeRegion,false,activeContext);
    if(!tourPanel.hidden)selection.hidden=true;
-   map.addSource('classification',{type:'image',url:'/api/classification/image',coordinates:[[west,north],[east,north],[east,south],[west,south]]});
+   map.addSource('classification',{type:'image',url:'public/data/classification.png',coordinates:[[west,north],[east,north],[east,south],[west,south]]});
    map.addLayer({id:'formation',type:'raster',source:'classification',paint:{'raster-opacity':Number(document.querySelector('#opacity').value),'raster-resampling':'nearest','raster-fade-duration':0}},'boundaries');
    map.setLayoutProperty('formation','visibility',document.querySelector('#formation').checked?'visible':'none');
    addCaseMarkers();
@@ -325,18 +360,16 @@ async function startMap(){
    selection.querySelector('p').textContent='';
    const {lng,lat}=e.lngLat.wrap();
    const coordinates=lng.toFixed(4)+'°, '+lat.toFixed(4)+'° (lon, lat)';
-   document.querySelector('#selection .eyebrow').textContent='MODEL ESTIMATE · ORIGINAL PIXEL';
+   document.querySelector('#selection .eyebrow').textContent='MODEL ESTIMATE · DISPLAY PREVIEW';
    document.querySelector('#selection strong').textContent='Reading classification…';
    try{
-    const result=await fetch('/api/classification/query?lon='+lng+'&lat='+lat);
-    if(!result.ok)throw new Error('Query failed');
-    const pixel=await result.json();if(current!==requestNumber)return;
+    const pixel=await queryPreviewPixel(lng,lat);if(current!==requestNumber)return;
     const entry=metadata.palette.find(x=>x.code===pixel.code);
-    document.querySelector('#selection strong').textContent=pixel.code===null?(pixel.status==='nodata'?'NoData':'Outside raster extent'):(entry?.label||'Unmapped code '+pixel.code);
-    document.querySelector('#selection p').textContent=(pixel.code===null?'No classification value.':'Class '+pixel.code+' · QGIS symbleEA. ')+coordinates+'. Observation period and accuracy metadata not supplied.';
+    document.querySelector('#selection strong').textContent=pixel.code===null?(pixel.status==='nodata'?'NoData':pixel.status==='outside_extent'?'Outside raster extent':'No classification value'):(entry?.label||'Unmapped code '+pixel.code);
+    document.querySelector('#selection p').textContent=(pixel.code===null?'No classification value.':'Class '+pixel.code+' · QGIS symbleEA. ')+coordinates+'. Query follows the display preview (about 3 km). Observation period and accuracy metadata not supplied.';
    }catch{if(current===requestNumber)document.querySelector('#selection strong').textContent='Pixel query unavailable. Try again.';}
   });
- }catch(error){status.textContent=error.message+' · Run the local raster preparation step.';}
+ }catch(error){status.textContent=error.message+' · Check the deployment files.';}
 }
 startMap();
 regionSelect.addEventListener('change',event=>{

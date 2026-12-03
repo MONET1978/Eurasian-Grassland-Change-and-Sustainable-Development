@@ -264,12 +264,12 @@ Read the case study ↓	阅读案例 ↓
 Natural Earth · Project classification	Natural Earth · 项目分类
 A map resource could not load. Reload to retry.	地图资源加载失败，请刷新重试。
 Grassland alliances · Model estimates	草原群系 · 模型估计
-MODEL ESTIMATE · ORIGINAL PIXEL	模型估计 · 原始像元
+MODEL ESTIMATE · DISPLAY PREVIEW	模型估计 · 显示预览
 Reading classification…	正在读取分类…
 NoData	无数据
 Outside raster extent	超出栅格范围
 Pixel query unavailable. Try again.	像元查询暂不可用，请重试。
-Classification metadata unavailable · Run the local raster preparation step.	分类元数据不可用，请运行本地栅格准备脚本。
+Classification metadata unavailable · Check the deployment files.	分类元数据不可用，请检查部署文件。
 Map engine unavailable · Run the local raster preparation step.	地图引擎不可用，请检查本地地图资源。
 How might grazing management affect recovery?	放牧管理可能如何影响生态恢复？
 A future assessment would need stocking rates, seasonal grazing patterns and independent ecological observations.	未来评估需要载畜率、季节性放牧方式和独立生态观测。

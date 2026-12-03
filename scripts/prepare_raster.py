@@ -10,8 +10,8 @@ from rasterio.transform import from_bounds
 from PIL import Image
 
 root = Path(__file__).resolve().parents[1]
-output = root / '.local'
-output.mkdir(exist_ok=True)
+output = root / 'public/data'
+output.mkdir(parents=True, exist_ok=True)
 source = root / 'data/prediction_result_20260425_3_onlyGrass_final.tif'
 palette = {int(e.attrib['value']): dict(code=int(e.attrib['value']), label=e.attrib['label'], color=e.attrib['color'], alpha=int(e.attrib.get('alpha',255))) for e in ET.parse(root / 'data/symbleEA.qml').findall('.//paletteEntry')}
 with rasterio.open(source) as ds:
@@ -36,7 +36,7 @@ with rasterio.open(source) as ds:
                     resolution_degrees=list(ds.res), bounds=list(ds.bounds), nodata=ds.nodata,
                     display_crs='EPSG:3857', display_size=[width,height], resampling='nearest',
                     palette=list(palette.values()), style='symbleEA.qml',
-                    mapping_status='Labels and colors taken verbatim from QGIS symbleEA.qml', license='Not supplied; local access only',
+                    mapping_status='Labels and colors taken verbatim from QGIS symbleEA.qml', license='Not supplied',
                     observation_period='Not supplied; filename date is not an observation period')
     (output / 'classification.json').write_text(json.dumps(metadata, indent=2))
     print(json.dumps(metadata))

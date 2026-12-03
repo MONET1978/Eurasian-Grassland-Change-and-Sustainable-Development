@@ -1,0 +1,1488 @@
+{
+  "source": "prediction_result_20260425_3_onlyGrass_final.tif",
+  "crs": "EPSG:4326",
+  "width": 26479,
+  "height": 7573,
+  "resolution_degrees": [
+    0.004491576421000001,
+    0.004491576420999999
+  ],
+  "bounds": [
+    16.156200384889594,
+    25.98826116957776,
+    135.0886524365486,
+    60.00296940581076
+  ],
+  "nodata": -2147483648.0,
+  "display_crs": "EPSG:3857",
+  "display_size": [
+    4096,
+    1671
+  ],
+  "resampling": "nearest",
+  "palette": [
+    {
+      "code": 0,
+      "label": "\u72d7\u7259\u6839\uff08Cynodon dactylon\uff09\u8349\u7538",
+      "color": "#5ebb45",
+      "alpha": 255
+    },
+    {
+      "code": 1,
+      "label": "\u6809\u53f6\u84bf\uff08Neopallasia pectinata\uff09\u8352\u6f20\u8349\u539f",
+      "color": "#58652e",
+      "alpha": 255
+    },
+    {
+      "code": 2,
+      "label": "\u9a86\u9a7c\u523a\uff08Alhagi camelorum\uff09\u8352\u6f20",
+      "color": "#d5803f",
+      "alpha": 255
+    },
+    {
+      "code": 3,
+      "label": "\u8499\u53e4\u97ed\uff08Allium mongolicum\uff09\u8352\u6f20",
+      "color": "#d5813f",
+      "alpha": 255
+    },
+    {
+      "code": 4,
+      "label": "\u84cd\u72b6\u4e9a\u83ca\uff08Ajania achilleoides\uff09\u8352\u6f20\u8349\u539f",
+      "color": "#d26f6d",
+      "alpha": 255
+    },
+    {
+      "code": 5,
+      "label": "\u51b0\u8349\uff08Agropyron cristatum\uff09\u8349\u539f",
+      "color": "#b0904f",
+      "alpha": 255
+    },
+    {
+      "code": 6,
+      "label": "\u8349\u539f\u85b9\u8349\uff08Carex liparocarpos\uff09\u8349\u539f",
+      "color": "#5ebb46",
+      "alpha": 255
+    },
+    {
+      "code": 7,
+      "label": "\u9ed1\u9ea6\u8349\uff08Lolium perenne\uff09\u8349\u539f",
+      "color": "#b0914f",
+      "alpha": 255
+    },
+    {
+      "code": 8,
+      "label": "\u9e21\u773c\u8349\uff08Kummerowia striata\uff09\u8349\u7538",
+      "color": "#58662e",
+      "alpha": 255
+    },
+    {
+      "code": 9,
+      "label": "\u78b1\u97ed\uff08Allium polyrrhizum\uff09\u8349\u539f",
+      "color": "#58672e",
+      "alpha": 255
+    },
+    {
+      "code": 10,
+      "label": "\u8282\u8282\u8349\uff08Equisetum ramosissimum\uff09\u8349\u7538",
+      "color": "#58682e",
+      "alpha": 255
+    },
+    {
+      "code": 11,
+      "label": "\u82e6\u8c46\u5b50\uff08Sophora alopecuroides\uff09\u76d0\u751f\u8349\u7538",
+      "color": "#58692e",
+      "alpha": 255
+    },
+    {
+      "code": 12,
+      "label": "\u84dd\u523a\u5934\uff08Echinops davuricus\uff09\u8349\u7538",
+      "color": "#586a2e",
+      "alpha": 255
+    },
+    {
+      "code": 13,
+      "label": "\u5176\u5b83\u5d69\u8349\uff08Kobresia spp.)\u9ad8\u5bd2\u8349\u7538\uff08\u4e13\u4e3a\u690d\u88ab\u5236\u56fe\uff09",
+      "color": "#b0924f",
+      "alpha": 255
+    },
+    {
+      "code": 14,
+      "label": "\u5c0f\u85dc\uff08Chenopodium ficifolium\uff09\u8352\u6f20",
+      "color": "#d5823f",
+      "alpha": 255
+    },
+    {
+      "code": 15,
+      "label": "\u7f8a\u8305\uff08Festuca ovina\uff09\u6742\u7c7b\u8349\u8349\u7538\u8349\u539f",
+      "color": "#b0934f",
+      "alpha": 255
+    },
+    {
+      "code": 16,
+      "label": "\u8335\u9648\u84bf\uff08Artemisia capillaris\uff09\u8349\u539f",
+      "color": "#d2706d",
+      "alpha": 255
+    },
+    {
+      "code": 17,
+      "label": "\u5176\u4ed6\u9488\u8305\u8349\u539f\uff08\u4e13\u4e3a\u690d\u88ab\u5236\u56fe\uff09",
+      "color": "#b0944f",
+      "alpha": 255
+    },
+    {
+      "code": 18,
+      "label": "\u732a\u6bdb\u84bf\uff08Artemisia scoparia\uff09\u8349\u539f",
+      "color": "#d2716d",
+      "alpha": 255
+    },
+    {
+      "code": 19,
+      "label": "\u89d2\u679c\u85dc\uff08Ceratocarpus arenarius\uff09\u8352\u6f20",
+      "color": "#d5833f",
+      "alpha": 255
+    },
+    {
+      "code": 20,
+      "label": "\u9189\u9a6c\u8349\uff08Achnatherum inebrians\uff09\u8349\u539f",
+      "color": "#b0954f",
+      "alpha": 255
+    },
+    {
+      "code": 21,
+      "label": "\u7cd9\u82cf\uff08Phlomoides?umbrosa\uff09\u8349\u7538",
+      "color": "#586b2e",
+      "alpha": 255
+    },
+    {
+      "code": 22,
+      "label": "\u5927\u53f6\u7ae0\uff08Deyeuxia purpurea\uff09\u8349\u539f",
+      "color": "#b0964f",
+      "alpha": 255
+    },
+    {
+      "code": 23,
+      "label": "\u5927\u7c7d\u84bf\uff08Artemisia sieversiana\uff09\u8352\u6f20\u8349\u539f",
+      "color": "#d2726d",
+      "alpha": 255
+    },
+    {
+      "code": 24,
+      "label": "\u5730\u80a4\uff08Bassia scoparia\uff09\u8349\u7538",
+      "color": "#586c2e",
+      "alpha": 255
+    },
+    {
+      "code": 25,
+      "label": "\u57ab\u72b6\u9a7c\u7ed2\u85dc\uff08Ceratoides compacta\uff09\u8352\u6f20",
+      "color": "#d5843f",
+      "alpha": 255
+    },
+    {
+      "code": 26,
+      "label": "\u98ce\u6bdb\u83ca\uff08Saussurea japonica \uff09\u8349\u539f",
+      "color": "#586d2e",
+      "alpha": 255
+    },
+    {
+      "code": 27,
+      "label": "\u84bf\u5c5e\uff08Artemisia spp.\uff09\u8352\u6f20",
+      "color": "#d5853f",
+      "alpha": 255
+    },
+    {
+      "code": 28,
+      "label": "\u78b1\u84bf\uff08Artemisia anethifolia\uff09\u8349\u539f",
+      "color": "#586e2e",
+      "alpha": 255
+    },
+    {
+      "code": 29,
+      "label": "\u94c3\u94c3\u9999\u9752\uff08Anaphalis hancockii\uff09\u8349\u539f",
+      "color": "#586f2e",
+      "alpha": 255
+    },
+    {
+      "code": 30,
+      "label": "\u6728\u8d3c\uff08Equisetum hyemale\uff09\u8349\u7538",
+      "color": "#58702e",
+      "alpha": 255
+    },
+    {
+      "code": 31,
+      "label": "\u725b\u679d\u5b50\uff08Lespedeza potaninii\uff09\u8349\u539f",
+      "color": "#d2736d",
+      "alpha": 255
+    },
+    {
+      "code": 32,
+      "label": "\u6563\u679d\u84ec\uff08Pyankovia brachiata\uff09\u8352\u6f20",
+      "color": "#d5863f",
+      "alpha": 255
+    },
+    {
+      "code": 33,
+      "label": "\u5c71\u84bf\uff08Artemisia brachyloba\uff09\u8349\u539f",
+      "color": "#d2746d",
+      "alpha": 255
+    },
+    {
+      "code": 34,
+      "label": "\u9a7c\u7ed2\u85dc\uff08Krascheninnikovia ceratoides\uff09\u8352\u6f20\u8349\u539f",
+      "color": "#d2756d",
+      "alpha": 255
+    },
+    {
+      "code": 35,
+      "label": "\u71d5\u9ea6\uff08Avena sativa\uff09\u8349\u7538",
+      "color": "#b0974f",
+      "alpha": 255
+    },
+    {
+      "code": 36,
+      "label": "\u963f\u5c14\u6cf0\u72d7\u5a03\u82b1\uff08Aster altaicus\uff09\u8349\u539f",
+      "color": "#58712e",
+      "alpha": 255
+    },
+    {
+      "code": 37,
+      "label": "\u963f\u5c14\u6cf0\u7fbd\u8863\u8349\uff08Alchemilla pinguis\uff09",
+      "color": "#58722e",
+      "alpha": 255
+    },
+    {
+      "code": 38,
+      "label": "\u8378\u8360\uff08Eleocharis dulcis\uff09\u6cbc\u6cfd\u8349\u7538",
+      "color": "#5ebb47",
+      "alpha": 255
+    },
+    {
+      "code": 39,
+      "label": "\u67c4\u56ca\u85b9\u8349\uff08Carex stipitiutriculata\uff09\u8349\u7538",
+      "color": "#5ebb48",
+      "alpha": 255
+    },
+    {
+      "code": 40,
+      "label": "\u8349\u5730\u8001\u9e73\u8349\uff08Geranium pratense\uff09\u8349\u7538",
+      "color": "#58732e",
+      "alpha": 255
+    },
+    {
+      "code": 41,
+      "label": "\u5927\u7a57\u85b9\u8349\uff08Carex rhynchophysa\uff09\u8349\u7538",
+      "color": "#5ebb49",
+      "alpha": 255
+    },
+    {
+      "code": 42,
+      "label": "\u706f\u82af\u8349\uff08Juncus effusus\uff09\u8349\u7538",
+      "color": "#5ebb4a",
+      "alpha": 255
+    },
+    {
+      "code": 43,
+      "label": "\u65ad\u7a57\u72d7\u5c3e\u8349\uff08Setaria arenaria\uff09\u8349\u539f",
+      "color": "#b0984f",
+      "alpha": 255
+    },
+    {
+      "code": 44,
+      "label": "\u9ec4\u80cc\u8349\uff08Themeda triandra var.japonica\uff09\u8349\u4e1b",
+      "color": "#d36ab0",
+      "alpha": 255
+    },
+    {
+      "code": 45,
+      "label": "\u706b\u7ed2\u8349\uff08Leontopodium leontopodioides\uff09\u8349\u539f",
+      "color": "#b0994f",
+      "alpha": 255
+    },
+    {
+      "code": 46,
+      "label": "\u8d56\u8349\uff08Leymus secalinus\uff09\u8352\u6f20\u8349\u539f",
+      "color": "#5ebb4b",
+      "alpha": 255
+    },
+    {
+      "code": 47,
+      "label": "\u9a86\u9a7c\u523a\uff08Alhagi camelorum\uff09\u76d0\u751f\u8349\u7538",
+      "color": "#58742e",
+      "alpha": 255
+    },
+    {
+      "code": 48,
+      "label": "\u8499\u53e4\u84bf\uff08Artemisia mongolica\uff09\u8349\u539f",
+      "color": "#d2766d",
+      "alpha": 255
+    },
+    {
+      "code": 49,
+      "label": "\u626d\u9ec4\u8305\uff08Heteropogon contortus\uff09\u8349\u4e1b",
+      "color": "#d36bb0",
+      "alpha": 255
+    },
+    {
+      "code": 50,
+      "label": "\u5176\u4ed6\u7f8a\u8305\u8349\u539f\uff08\u4e13\u4e3a\u690d\u88ab\u5236\u56fe\uff09",
+      "color": "#b09a4f",
+      "alpha": 255
+    },
+    {
+      "code": 51,
+      "label": "\u7ec6\u679c\u85b9\u8349\uff08Carex stenocarpa\uff09\u3001\u6742\u7c7b\u8349\u6cbc\u6cfd\u8349\u7538",
+      "color": "#5ebb4c",
+      "alpha": 255
+    },
+    {
+      "code": 52,
+      "label": "\u9999\u84b2 \uff08Typha spp.\uff09\u6cbc\u6cfd\uff08\u4e13\u4e3a\u690d\u88ab\u5236\u56fe\uff09",
+      "color": "#5a94b1",
+      "alpha": 255
+    },
+    {
+      "code": 53,
+      "label": "\u7f8a\u8349\uff08Leymus chinensis\uff09\u8349\u7538",
+      "color": "#5ebb4d",
+      "alpha": 255
+    },
+    {
+      "code": 54,
+      "label": "\u65e9\u719f\u79be\uff08Poa spp.\uff09\u8349\u7538\uff08\u4e13\u4e3a\u690d\u88ab\u5236\u56fe\uff09",
+      "color": "#b09b4f",
+      "alpha": 255
+    },
+    {
+      "code": 55,
+      "label": "\u5176\u4ed6\u732a\u6bdb\u83dc\uff08Salsola spp.\uff09\u8352\u6f20",
+      "color": "#d5873f",
+      "alpha": 255
+    },
+    {
+      "code": 56,
+      "label": "Carex pachystylis \u8352\u6f20\u8349\u539f",
+      "color": "#5ebb4e",
+      "alpha": 255
+    },
+    {
+      "code": 57,
+      "label": "\u827e\u84bf\uff08Artemisia argyi\uff09\u8349\u539f",
+      "color": "#d2776d",
+      "alpha": 255
+    },
+    {
+      "code": 58,
+      "label": "\u8349\u7389\u6885\uff08Anemone rivularis\uff09\u8349\u7538",
+      "color": "#58752e",
+      "alpha": 255
+    },
+    {
+      "code": 59,
+      "label": "\u9ed1\u82b1\u85b9\u8349\uff08Carex melanantha\uff09\u8349\u7538",
+      "color": "#5ebb4f",
+      "alpha": 255
+    },
+    {
+      "code": 60,
+      "label": "\u82b1\u82b1\u67f4\uff08Karelinia caspica\uff09\u76d0\u751f\u8349\u7538",
+      "color": "#58762e",
+      "alpha": 255
+    },
+    {
+      "code": 61,
+      "label": "\u85dc\uff08Chenopodium album\uff09\u8349\u539f",
+      "color": "#59762e",
+      "alpha": 255
+    },
+    {
+      "code": 62,
+      "label": "\u9a86\u9a7c\u84bf\uff08Peganum nigellastrum\uff09\u8349\u539f",
+      "color": "#5a762e",
+      "alpha": 255
+    },
+    {
+      "code": 63,
+      "label": "\u725b\u5c3e\u84bf\uff08Artemisia dubia\uff09\u8349\u539f",
+      "color": "#d2786d",
+      "alpha": 255
+    },
+    {
+      "code": 64,
+      "label": "\u5929\u5c71\u732a\u6bdb\u83dc\uff08Salsola junatovii\uff09\u8352\u6f20",
+      "color": "#d5883f",
+      "alpha": 255
+    },
+    {
+      "code": 65,
+      "label": "\u76d0\u7a57\u6728\uff08Halostachys belangeriana\uff09\u8352\u6f20",
+      "color": "#d5893f",
+      "alpha": 255
+    },
+    {
+      "code": 66,
+      "label": "\u7d2b\u83c0\u6728\uff08Asterothamnus spp.\uff09\u8352\u6f20",
+      "color": "#d58a3f",
+      "alpha": 255
+    },
+    {
+      "code": 67,
+      "label": "\u523a\u6c99\u84ec\uff08Salsola tragus\uff09\u8352\u6f20",
+      "color": "#d58b3f",
+      "alpha": 255
+    },
+    {
+      "code": 68,
+      "label": "\u5927\u706b\u8349\uff08Anemone tomentosa\uff09\u8349\u539f",
+      "color": "#5b762e",
+      "alpha": 255
+    },
+    {
+      "code": 69,
+      "label": "\u7bad\u53f6\u6a50\u543e\uff08Ligularia sagitta\uff09\u8349\u7538",
+      "color": "#5c762e",
+      "alpha": 255
+    },
+    {
+      "code": 70,
+      "label": "\u9a6c\u5510\uff08Digitaria sanguinalis\uff09\u8349\u4e1b",
+      "color": "#d36cb0",
+      "alpha": 255
+    },
+    {
+      "code": 71,
+      "label": "\u6d3d\u8349\uff08Koeleria cristata\uff09\u8349\u539f",
+      "color": "#b09c4f",
+      "alpha": 255
+    },
+    {
+      "code": 72,
+      "label": "\u7802\u97ed\uff08Allium bidentatum\uff09\u8349\u539f",
+      "color": "#5d762e",
+      "alpha": 255
+    },
+    {
+      "code": 73,
+      "label": "\u65e0\u8292\u96c0\u9ea6\uff08Bromus inermis\uff09\u8349\u7538",
+      "color": "#5fbb4f",
+      "alpha": 255
+    },
+    {
+      "code": 74,
+      "label": "\u65b0\u7586\u65e9\u719f\u79be\uff08Poa versicolor subsp. relaxa\uff09\u8349\u7538\u8349\u539f",
+      "color": "#b09d4f",
+      "alpha": 255
+    },
+    {
+      "code": 75,
+      "label": "\u76d0\u8282\u6728\uff08Halocnemum strobilaceum\uff09\u8352\u6f20",
+      "color": "#d58c3f",
+      "alpha": 255
+    },
+    {
+      "code": 76,
+      "label": "\u4e1c\u65b9\u9488\u8305\uff08Stipa orientalis\uff09\u8352\u6f20\u8349\u539f",
+      "color": "#b09e4f",
+      "alpha": 255
+    },
+    {
+      "code": 77,
+      "label": "\u6208\u58c1\u85dc\uff08Iljinia regelii\uff09\u8352\u6f20",
+      "color": "#d58d3f",
+      "alpha": 255
+    },
+    {
+      "code": 78,
+      "label": "\u6c9f\u53f6\u7f8a\u8305\uff08Festuca rupicola=Festuca sulcata\uff09\u8349\u539f\uff08\u4e13\u4e3a\u690d\u88ab\u5236\u56fe\uff09",
+      "color": "#b09f4f",
+      "alpha": 255
+    },
+    {
+      "code": 79,
+      "label": "\u82a8\u82a8\u8349\uff08Achnatherum splendens\uff09+\u9a7c\u7ed2\u85dc\uff08Krascheninnikovia ceratoides\uff09\u8352\u6f20\u8349\u539f",
+      "color": "#b0a04f",
+      "alpha": 255
+    },
+    {
+      "code": 80,
+      "label": "\u82a6\u82c7\uff08Phragmites australis\uff09\u76d0\u751f\u8349\u7538\uff08\u542b\u76d0\u751f\u534a\u704c\u6728\uff09",
+      "color": "#60bb4f",
+      "alpha": 255
+    },
+    {
+      "code": 81,
+      "label": "\u4e09\u8292\u8349\uff08Aristida adscensionis\uff09\u8352\u6f20\u8349\u539f",
+      "color": "#b0a14f",
+      "alpha": 255
+    },
+    {
+      "code": 82,
+      "label": "\u5347\u9a6c\u5510\uff08Digitaria ciliaris\uff09\u8349\u539f",
+      "color": "#b0a24f",
+      "alpha": 255
+    },
+    {
+      "code": 83,
+      "label": "\u5929\u5c71\u7fbd\u8863\u8349\uff08Alchemilla tianschanica\uff09\u8349\u539f",
+      "color": "#5e762e",
+      "alpha": 255
+    },
+    {
+      "code": 84,
+      "label": "\u8431\u8349\uff08Hemerocallis fulva\uff09\u8349\u539f",
+      "color": "#5f762e",
+      "alpha": 255
+    },
+    {
+      "code": 85,
+      "label": "\u91ce\u9752\u8305\uff08Deyeuxia pyramidalis\uff09\u8349\u7538",
+      "color": "#b0a34f",
+      "alpha": 255
+    },
+    {
+      "code": 86,
+      "label": "\u7fbd\u8863\u8349\uff08Alchemilla japonica\uff09\u8349\u539f",
+      "color": "#60762e",
+      "alpha": 255
+    },
+    {
+      "code": 87,
+      "label": "\u5ea7\u82b1\u9488\u8305\uff08Stipa subsessiliflora\uff09\u8349\u539f\uff08\u4e13\u4e3a\u690d\u88ab\u5236\u56fe\uff09",
+      "color": "#b0a44f",
+      "alpha": 255
+    },
+    {
+      "code": 88,
+      "label": "\u8349\u9ebb\u9ec4\uff08Ephedra sinica\uff09\u8349\u539f",
+      "color": "#d3786d",
+      "alpha": 255
+    },
+    {
+      "code": 89,
+      "label": "\u8349\u6c99\u8695\uff08Tripogon bromoides\uff09\u8349\u539f",
+      "color": "#b0a54f",
+      "alpha": 255
+    },
+    {
+      "code": 90,
+      "label": "\u77ed\u82b1\u9488\u8305\uff08Stipa breviflora\uff09\u5178\u578b\u8349\u539f",
+      "color": "#b0a64f",
+      "alpha": 255
+    },
+    {
+      "code": 91,
+      "label": "\u534e\u5317\u767d\u524d\uff08Vincetoxicum mongolicum\uff09\u8349\u539f",
+      "color": "#61762e",
+      "alpha": 255
+    },
+    {
+      "code": 92,
+      "label": "\u5c11\u82b1\u84ba\u85dc\u8349\uff08Cenchrus spinifex\uff09\u8349\u539f",
+      "color": "#b0a74f",
+      "alpha": 255
+    },
+    {
+      "code": 93,
+      "label": "\u9a7c\u7ed2\u85dc\uff08Ceratoides latens\uff09\u8352\u6f20",
+      "color": "#d58e3f",
+      "alpha": 255
+    },
+    {
+      "code": 94,
+      "label": "\u65b0\u7586\u85b9\u8349\uff08Carex turkestanica\uff09\u8349\u7538",
+      "color": "#61bb4f",
+      "alpha": 255
+    },
+    {
+      "code": 95,
+      "label": "\u91ce\u53e4\u8349\uff08Arundinella hirta\uff09\u8349\u7538",
+      "color": "#62bb4f",
+      "alpha": 255
+    },
+    {
+      "code": 96,
+      "label": "\u4e2d\u534e\u8349\u6c99\u8695\uff08Tripogon chinensis\uff09\u8349\u539f",
+      "color": "#b1a74f",
+      "alpha": 255
+    },
+    {
+      "code": 97,
+      "label": "\u7c7d\u84bf\uff08Artemisia sphaerocephala\uff09\u8352\u6f20",
+      "color": "#d58f3f",
+      "alpha": 255
+    },
+    {
+      "code": 98,
+      "label": "\u725b\u7b4b\u8349\uff08Eleusine indica\uff09\u8349\u539f",
+      "color": "#b2a74f",
+      "alpha": 255
+    },
+    {
+      "code": 99,
+      "label": "\u767d\u8305\uff08Imperata cylindrica\uff09\u8349\u7538",
+      "color": "#63bb4f",
+      "alpha": 255
+    },
+    {
+      "code": 100,
+      "label": "\u77ed\u67c4\u8349\uff08Brachypodium syloaticum\uff09\u8349\u7538",
+      "color": "#64bb4f",
+      "alpha": 255
+    },
+    {
+      "code": 101,
+      "label": "\u91d1\u9732\u6885\uff08Potentilla fruticosa\uff09\u704c\u4e1b\u5316\u8349\u7538",
+      "color": "#d4786d",
+      "alpha": 255
+    },
+    {
+      "code": 102,
+      "label": "\u4e5d\u9876\u8349\uff08Enneapogon desvauxii\uff09\u8349\u539f",
+      "color": "#b3a74f",
+      "alpha": 255
+    },
+    {
+      "code": 103,
+      "label": "\u9570\u8292\u9488\u8305\uff08Stipa caucasica\uff09\u8349\u539f",
+      "color": "#b4a74f",
+      "alpha": 255
+    },
+    {
+      "code": 104,
+      "label": "\u8def\u8fb9\u9752\uff08Geum aleppicum\uff09\u8349\u7538",
+      "color": "#62762e",
+      "alpha": 255
+    },
+    {
+      "code": 105,
+      "label": "\u725b\u7b4b\u8349\uff08Eleusine indica\uff09\u8349\u4e1b",
+      "color": "#d46db0",
+      "alpha": 255
+    },
+    {
+      "code": 106,
+      "label": "\u84b2\u516c\u82f1\uff08Taraxacum mongolicum\uff09\u8349\u4e1b",
+      "color": "#d56db0",
+      "alpha": 255
+    },
+    {
+      "code": 107,
+      "label": "\u6c99\u97ad\uff08Psammochloa villosa\uff09\u8352\u6f20",
+      "color": "#d5903f",
+      "alpha": 255
+    },
+    {
+      "code": 108,
+      "label": "\u677e\u53f6\u732a\u6bdb\u83dc\uff08Salsola laricifolia\uff09\u8352\u6f20",
+      "color": "#d5913f",
+      "alpha": 255
+    },
+    {
+      "code": 109,
+      "label": "\u96fe\u51b0\u85dc\uff08Grubovia dasyphylla\uff09\u8349\u539f",
+      "color": "#63762e",
+      "alpha": 255
+    },
+    {
+      "code": 110,
+      "label": "\u7ec6\u53f6\u97ed\uff08Allium tenuissimum\uff09\u8352\u6f20\u8349\u539f",
+      "color": "#64762e",
+      "alpha": 255
+    },
+    {
+      "code": 111,
+      "label": "\u5f69\u82b1\u5c5e\uff08Acantalimon sp.\uff09\u9ad8\u5bd2\u8352\u6f20",
+      "color": "#d6913f",
+      "alpha": 255
+    },
+    {
+      "code": 112,
+      "label": "\u534e\u5317\u526a\u80a1\u9896\uff08Agrostis clavata\uff09\u8349\u7538",
+      "color": "#b5a74f",
+      "alpha": 255
+    },
+    {
+      "code": 113,
+      "label": "\u5bc6\u6bdb\u767d\u83b2\u84bf\uff08Artemisia gmelinii var. messerschmidiana\uff09\u8349\u539f",
+      "color": "#d5786d",
+      "alpha": 255
+    },
+    {
+      "code": 114,
+      "label": "\u7ebf\u53f6\u83ca\uff08Filifolium sibiricum\uff09\u8349\u7538\u8349\u539f",
+      "color": "#65762e",
+      "alpha": 255
+    },
+    {
+      "code": 115,
+      "label": "\u65b0\u7586\u7ee2\u84bf\uff08Seriphidium kaschgaricum=\u5580\u4ec0\u84bfArtemisia kaschgarica\uff09\u8352\u6f20",
+      "color": "#d7913f",
+      "alpha": 255
+    },
+    {
+      "code": 116,
+      "label": "\u7f8a\u8305\uff08Festuca ovina\uff09\u9ad8\u5bd2\u8349\u539f",
+      "color": "#b6a74f",
+      "alpha": 255
+    },
+    {
+      "code": 117,
+      "label": "\u7350\u8305\uff08Aeluropus sinensis\uff09\u76d0\u751f\u8349\u7538",
+      "color": "#65bb4f",
+      "alpha": 255
+    },
+    {
+      "code": 118,
+      "label": "\u661f\u661f\u8349\uff08Puccinellia tenuiflora\uff09\u76d0\u751f\u8349\u7538",
+      "color": "#b7a74f",
+      "alpha": 255
+    },
+    {
+      "code": 119,
+      "label": "\u9e2d\u8305\uff08Dactylis glomerata\uff09\u8349\u7538",
+      "color": "#b8a74f",
+      "alpha": 255
+    },
+    {
+      "code": 120,
+      "label": "\u6241\u7a57\u725b\u97ad\u8349\uff08Hemarthria compressa\uff09\u8349\u4e1b",
+      "color": "#d66db1",
+      "alpha": 255
+    },
+    {
+      "code": 121,
+      "label": "\u5bf8\u8349\u82d4\uff08Carex duriuscula\uff09\u8349\u7538\uff081 100\u56fe\uff0c\u85b9\u8349\u3001\u6742\u7c7b\u8349\u8349\u7538\uff09",
+      "color": "#66bb4f",
+      "alpha": 255
+    },
+    {
+      "code": 122,
+      "label": "\u78b1\u84ec\uff08Suaeda glauca\uff09\u76d0\u751f\u8349\u7538",
+      "color": "#66762e",
+      "alpha": 255
+    },
+    {
+      "code": 123,
+      "label": "\u6728\u5730\u80a4\uff08Bassia prostrata\uff09\u8349\u539f",
+      "color": "#d6786d",
+      "alpha": 255
+    },
+    {
+      "code": 124,
+      "label": "\u6c99\u84ec\uff08Agriophyllum squarrosum\uff09+\u866b\u5b9e\uff08Corispermum spp.\uff09\u6c99\u5730\u5148\u950b\u690d\u7269\u7fa4\u843d",
+      "color": "#67762e",
+      "alpha": 255
+    },
+    {
+      "code": 125,
+      "label": "\u65b0\u7586\u9488\u8305\uff08Stipa sareptana\uff09\u8349\u539f\uff1f",
+      "color": "#b9a74f",
+      "alpha": 255
+    },
+    {
+      "code": 126,
+      "label": "\u661f\u6bdb\u59d4\u9675\u83dc\uff08Potentilla acaulis\uff09\u8349\u539f",
+      "color": "#67762f",
+      "alpha": 255
+    },
+    {
+      "code": 127,
+      "label": "\u76d0\u751f\u5047\u6728\u8d3c\uff08Anabasis salsa\uff09\u8352\u6f20",
+      "color": "#d8913f",
+      "alpha": 255
+    },
+    {
+      "code": 128,
+      "label": "\u767d\u8349\uff08Pennisetum flaccidum\uff09\u8349\u539f",
+      "color": "#baa74f",
+      "alpha": 255
+    },
+    {
+      "code": 129,
+      "label": "\u77ed\u67c4\u8349\uff08Brachypodium sylvaticum\uff09\u8349\u7538",
+      "color": "#bba74f",
+      "alpha": 255
+    },
+    {
+      "code": 130,
+      "label": "\u56ca\u679c\u78b1\u84ec\uff08Suaeda physophora\uff09\u8352\u6f20",
+      "color": "#d9913f",
+      "alpha": 255
+    },
+    {
+      "code": 131,
+      "label": "\u94f6\u7070\u65cb\u82b1\uff08Convolvulus ammannii\uff09\u8352\u6f20\u8349\u539f",
+      "color": "#677630",
+      "alpha": 255
+    },
+    {
+      "code": 132,
+      "label": "\u9488\u8305\uff08Stipa capillata\uff09\u8349\u7538\u8349\u539f",
+      "color": "#bca74f",
+      "alpha": 255
+    },
+    {
+      "code": 133,
+      "label": "\u7518\u8349\uff08Glycyrrhiza uralensis\uff09\u8349\u539f",
+      "color": "#677631",
+      "alpha": 255
+    },
+    {
+      "code": 134,
+      "label": "\u725b\u6bdb\u6be1\uff08Eleocharis yokoscensis\uff09\u8349\u7538",
+      "color": "#67bb4f",
+      "alpha": 255
+    },
+    {
+      "code": 135,
+      "label": "\u745e\u58eb\u7f8a\u8305\uff08Festuca valesiaca\uff09\u8349\u539f",
+      "color": "#bda74f",
+      "alpha": 255
+    },
+    {
+      "code": 136,
+      "label": "\u7f8a\u8305\uff08Festuca ovina\uff09\u8352\u6f20\u8349\u539f",
+      "color": "#bea74f",
+      "alpha": 255
+    },
+    {
+      "code": 137,
+      "label": "\u9488\u8305\uff08Stipa capillata\uff09\u77ee\u534a\u704c\u6728\u8352\u6f20\u8349\u539f\uff1f",
+      "color": "#bfa74f",
+      "alpha": 255
+    },
+    {
+      "code": 138,
+      "label": "\u514b\u6c0f\u7f8a\u8305\uff08Festuca kryloviana\uff09\u8349\u539f",
+      "color": "#c0a74f",
+      "alpha": 255
+    },
+    {
+      "code": 139,
+      "label": "\u5176\u4ed6\u85b9\u8349\uff08Carex spp.\uff09\u8352\u6f20\u8349\u539f",
+      "color": "#68bb4f",
+      "alpha": 255
+    },
+    {
+      "code": 140,
+      "label": "\u91ce\u97ed\uff08Allium ramosum\uff09\u8349\u539f",
+      "color": "#677632",
+      "alpha": 255
+    },
+    {
+      "code": 141,
+      "label": "\u767e\u91cc\u9999\uff08Thymus mongolicus\uff09\u8349\u539f",
+      "color": "#d7786d",
+      "alpha": 255
+    },
+    {
+      "code": 142,
+      "label": "\u77ed\u53f6\u5047\u6728\u8d3c\uff08Anabasis brevifolia\uff09\u8352\u6f20",
+      "color": "#da913f",
+      "alpha": 255
+    },
+    {
+      "code": 143,
+      "label": "\u8499\u53e4\u97ed\uff08Allium mongolicum\uff09\u8349\u539f",
+      "color": "#677633",
+      "alpha": 255
+    },
+    {
+      "code": 144,
+      "label": "\u82dc\u84ff\uff08Medicago sativa\uff09\u8349\u539f",
+      "color": "#677634",
+      "alpha": 255
+    },
+    {
+      "code": 145,
+      "label": "\u62ab\u78b1\u8349\uff08Elymus spp.\uff09\u8349\u539f",
+      "color": "#c1a74f",
+      "alpha": 255
+    },
+    {
+      "code": 146,
+      "label": "\u9690\u5b50\u8349\uff08Cleistogenes spp.\uff09\u8349\u539f\uff08\u4e13\u4e3a\u690d\u88ab\u5236\u56fe\uff09",
+      "color": "#c2a74f",
+      "alpha": 255
+    },
+    {
+      "code": 147,
+      "label": "\u65e0\u53f6\u5047\u6728\u8d3c\uff08Anabasis aphylla\uff09\u8352\u6f20",
+      "color": "#db913f",
+      "alpha": 255
+    },
+    {
+      "code": 148,
+      "label": "\u91ce\u827e\u84bf\uff08Artemisia lavandulifolia\uff09\u8349\u539f",
+      "color": "#677635",
+      "alpha": 255
+    },
+    {
+      "code": 149,
+      "label": "\u5782\u7a57\u62ab\u78b1\u8349\uff08Elymus nutans\uff09\u9ad8\u5bd2\u8349\u7538",
+      "color": "#c3a74f",
+      "alpha": 255
+    },
+    {
+      "code": 150,
+      "label": "\u704c\u6728\u4e9a\u83ca\uff08Ajania fruticulosa\uff09\u8352\u6f20\u8349\u539f",
+      "color": "#d8786d",
+      "alpha": 255
+    },
+    {
+      "code": 151,
+      "label": "\u78b1\u8305\uff08Puccinellia distans\uff09\u8349\u7538",
+      "color": "#c4a74f",
+      "alpha": 255
+    },
+    {
+      "code": 152,
+      "label": "\u82a6\u82c7\uff08Phragmites australis=Ph. communis\uff09\u8349\u539f",
+      "color": "#69bb4f",
+      "alpha": 255
+    },
+    {
+      "code": 153,
+      "label": "\u7ec6\u53f6\u65e9\u719f\u79be\u8349\u7538\u8349\u539f",
+      "color": "#c5a74f",
+      "alpha": 255
+    },
+    {
+      "code": 154,
+      "label": "\u523a\u65cb\u82b1\uff08Convolvulus tragacanthoides\uff09\u8352\u6f20",
+      "color": "#dc913f",
+      "alpha": 255
+    },
+    {
+      "code": 155,
+      "label": "\u82a6\u82c7\uff08Phragmites australis\uff09\u8352\u6f20",
+      "color": "#dd913f",
+      "alpha": 255
+    },
+    {
+      "code": 156,
+      "label": "\u7a17\uff08Echinochloa crus-galli\uff09\u8349\u4e1b",
+      "color": "#d66db2",
+      "alpha": 255
+    },
+    {
+      "code": 157,
+      "label": "\u53c9\u6bdb\u84ec\uff08Petrosimonia sibirica\uff09\u8352\u6f20",
+      "color": "#de913f",
+      "alpha": 255
+    },
+    {
+      "code": 158,
+      "label": "\u84bf\u53f6\u732a\u6bdb\u83dc\uff08Salsola abrotanoides\uff09\u8352\u6f20",
+      "color": "#df913f",
+      "alpha": 255
+    },
+    {
+      "code": 159,
+      "label": "\u6c99\u97ad\uff08Psammochloa villosa\uff09\u8352\u6f20\u8349\u539f",
+      "color": "#69bc4f",
+      "alpha": 255
+    },
+    {
+      "code": 160,
+      "label": "\u82a6\u82c7\uff08Phragmites australis\uff09\u6cbc\u6cfd",
+      "color": "#5aa9b1",
+      "alpha": 255
+    },
+    {
+      "code": 161,
+      "label": "\u8349\u9ebb\u9ec4\uff08Ephedra sinica\uff09\u8352\u6f20",
+      "color": "#e0913f",
+      "alpha": 255
+    },
+    {
+      "code": 162,
+      "label": "\u82a8\u82a8\u8349\uff08Achnatherum splendens\uff09\u8349\u7538",
+      "color": "#c6a74f",
+      "alpha": 255
+    },
+    {
+      "code": 163,
+      "label": "\u84ba\u85dc\uff08Tribulus terrestris\uff09\u8349\u539f",
+      "color": "#677636",
+      "alpha": 255
+    },
+    {
+      "code": 164,
+      "label": "\u5706\u53f6\u76d0\u722a\u722a\uff08Kalidium schrenkianum\uff09\u8352\u6f20",
+      "color": "#e1913f",
+      "alpha": 255
+    },
+    {
+      "code": 165,
+      "label": "\u758f\u53f6\u9a86\u9a7c\u523a\uff08Alhagi sparsifolia\uff09\u76d0\u751f\u8349\u7538",
+      "color": "#677637",
+      "alpha": 255
+    },
+    {
+      "code": 166,
+      "label": "\u7d2b\u82b1\u9488\u8305\uff08Stipa purpurea\uff09\u8349\u539f",
+      "color": "#c7a74f",
+      "alpha": 255
+    },
+    {
+      "code": 167,
+      "label": "\u7f8a\u8305\uff08Festuca ovina\uff09\u5178\u578b\u8349\u539f",
+      "color": "#c7a750",
+      "alpha": 255
+    },
+    {
+      "code": 168,
+      "label": "\u7ea4\u7ec6\u7ee2\u84bf\uff08Seriphidium gracilescens=\u5c0f\u84bfArtemisia gracilescens\uff09\u8352\u6f20",
+      "color": "#e2913f",
+      "alpha": 255
+    },
+    {
+      "code": 169,
+      "label": "\u62c2\u5b50\u8305\uff08Calamagrostis spp.\uff09\u8349\u7538",
+      "color": "#69bd4f",
+      "alpha": 255
+    },
+    {
+      "code": 170,
+      "label": "\u6728\u672c\u732a\u6bdb\u83dc\uff08Salsola aebuscula\uff09\u8352\u6f20",
+      "color": "#e3913f",
+      "alpha": 255
+    },
+    {
+      "code": 171,
+      "label": "\u732b\u5934\u523a\uff08Oxytropis aciphylla\uff09\u8352\u6f20\u8349\u539f",
+      "color": "#d9786d",
+      "alpha": 255
+    },
+    {
+      "code": 172,
+      "label": "\u8568\u9ebb\uff08Argentina anserina\uff09\u8349\u7538",
+      "color": "#677638",
+      "alpha": 255
+    },
+    {
+      "code": 173,
+      "label": "\u6c99\u97ad\uff08Psammochloa villosa\uff09\u8349\u539f",
+      "color": "#69be4f",
+      "alpha": 255
+    },
+    {
+      "code": 174,
+      "label": "\u73e0\u82bd\u84fc\uff08Polygonum viviparum\uff09\u9ad8\u5bd2\u8349\u7538",
+      "color": "#677639",
+      "alpha": 255
+    },
+    {
+      "code": 175,
+      "label": "\u9ad8\u5c71\u7ee2\u84bf\uff08Seriphidium rhodanthum=\u7c89\u82b1\u84bfArtemisia rhodantha\uff09\u8352\u6f20",
+      "color": "#e4913f",
+      "alpha": 255
+    },
+    {
+      "code": 176,
+      "label": "\u4f0a\u7281\u7ee2\u84bf\uff08Seriphidium transiliense\uff09\u8352\u6f20",
+      "color": "#e49140",
+      "alpha": 255
+    },
+    {
+      "code": 177,
+      "label": "\u9a6c\u853a\uff08Iris lactea var. chinensis\uff09\u8349\u7538",
+      "color": "#67763a",
+      "alpha": 255
+    },
+    {
+      "code": 178,
+      "label": "\u76d0\u751f\u8349\uff08Halogeton glomeratus\uff09\u8352\u6f20",
+      "color": "#e49141",
+      "alpha": 255
+    },
+    {
+      "code": 179,
+      "label": "\u5730\u6986\uff08Sanguisorba officinalis\uff09\u8349\u7538",
+      "color": "#67763b",
+      "alpha": 255
+    },
+    {
+      "code": 180,
+      "label": "\u6c99\u751f\u9488\u8305\uff08Stipa glareosa\uff09\u8352\u6f20\u8349\u539f",
+      "color": "#c7a751",
+      "alpha": 255
+    },
+    {
+      "code": 181,
+      "label": "\u9a86\u9a7c\u84ec\uff08Peganum harmala\uff09\u8352\u6f20",
+      "color": "#e49142",
+      "alpha": 255
+    },
+    {
+      "code": 182,
+      "label": "\u6c99\u751f\u9488\u8305\uff08Stipa glareosa\uff09\u8349\u539f\uff08\u4e13\u4e3a\u690d\u88ab\u5236\u56fe\uff09",
+      "color": "#c7a752",
+      "alpha": 255
+    },
+    {
+      "code": 183,
+      "label": "\u6cb9\u84bf\uff08Artemisia ordosica\uff09\u8352\u6f20",
+      "color": "#e49143",
+      "alpha": 255
+    },
+    {
+      "code": 184,
+      "label": "\u77ee\u751f\u5d69\u8349\uff08Kobresia humilis\uff09\u9ad8\u5bd2\u8349\u7538",
+      "color": "#c7a753",
+      "alpha": 255
+    },
+    {
+      "code": 185,
+      "label": "\u7ec6\u679d\u76d0\u722a\u722a\uff08Kalidium gracile\uff09\u8352\u6f20",
+      "color": "#e49144",
+      "alpha": 255
+    },
+    {
+      "code": 186,
+      "label": "\u65e9\u719f\u79be\uff08Poa spp.\uff09\u6742\u7c7b\u8349\u8349\u7538",
+      "color": "#c7a754",
+      "alpha": 255
+    },
+    {
+      "code": 187,
+      "label": "\u82a6\u82c7\uff08Phragmites australis\uff09\u5178\u578b\u8349\u7538",
+      "color": "#69bf4f",
+      "alpha": 255
+    },
+    {
+      "code": 188,
+      "label": "\u7c73\u84bf\uff08Artemisia dalailamae\uff09\u8352\u6f20\u8349\u539f",
+      "color": "#d9786e",
+      "alpha": 255
+    },
+    {
+      "code": 189,
+      "label": "\u7f8a\u8349\uff08Leymus chinensis\uff09\u4e1b\u751f\u79be\u8349\u8349\u7538\u8349\u539f",
+      "color": "#69c04f",
+      "alpha": 255
+    },
+    {
+      "code": 190,
+      "label": "\u535a\u6d1b\u5854\u7ee2\u84bf\uff08Seriphidium borotalensis=\u535a\u4e50\u84bfArtemisia borotalensis\uff09\u8352\u6f20",
+      "color": "#e49145",
+      "alpha": 255
+    },
+    {
+      "code": 191,
+      "label": "\u59d4\u9675\u83dc\u5c5e\uff08Potentilla spp.\uff09\u8349\u7538",
+      "color": "#67763c",
+      "alpha": 255
+    },
+    {
+      "code": 192,
+      "label": "\u732a\u6bdb\u84bf\uff08Artemisia scoparia\uff09\u8352\u6f20",
+      "color": "#e49146",
+      "alpha": 255
+    },
+    {
+      "code": 193,
+      "label": "\u6208\u58c1\u9488\u8305\uff08Stipa gobica\uff09\u8352\u6f20\u8349\u539f",
+      "color": "#c7a755",
+      "alpha": 255
+    },
+    {
+      "code": 194,
+      "label": "\u5176\u4ed6\u85b9\u8349\uff08Carex spp.\uff09\u9ad8\u5bd2\u8349\u539f",
+      "color": "#c7a756",
+      "alpha": 255
+    },
+    {
+      "code": 195,
+      "label": "\u72ed\u53f6\u9526\u9e21\u513f\uff08Caragana stenophylla\uff09\u77ee\u79be\u8349\u8352\u6f20\u8349\u539f",
+      "color": "#d9786f",
+      "alpha": 255
+    },
+    {
+      "code": 196,
+      "label": "\u6c99\u84bf\uff08Artemisia desertorum\uff09\u8352\u6f20",
+      "color": "#e49147",
+      "alpha": 255
+    },
+    {
+      "code": 197,
+      "label": "\u62ab\u78b1\u8349\uff08Elymus spp.\uff09\u8349\u7538",
+      "color": "#c7a757",
+      "alpha": 255
+    },
+    {
+      "code": 198,
+      "label": "\u84bf\u5c5e\uff08Artemisia spp.\uff09\u8349\u539f",
+      "color": "#d97870",
+      "alpha": 255
+    },
+    {
+      "code": 199,
+      "label": "\u732a\u6bdb\u84bf\uff08Artemisia scoparia\uff09\u8352\u6f20\u8349\u539f",
+      "color": "#67763d",
+      "alpha": 255
+    },
+    {
+      "code": 200,
+      "label": "\u8d56\u8349\uff08Leymus secalinus\uff09\u8349\u7538",
+      "color": "#69c24f",
+      "alpha": 255
+    },
+    {
+      "code": 201,
+      "label": "\u732b\u5934\u523a\uff08Oxytropis aciphylla\uff09\u8352\u6f20",
+      "color": "#e49148",
+      "alpha": 255
+    },
+    {
+      "code": 202,
+      "label": "\u6cb9\u84bf\uff08Artemisia ordosica\uff09\u8352\u6f20\u8349\u539f",
+      "color": "#d97871",
+      "alpha": 255
+    },
+    {
+      "code": 203,
+      "label": "\u65e0\u8292\u9690\u5b50\u8349\uff08Cleistogenes songorica\uff09\u8352\u6f20\u8349\u539f",
+      "color": "#c7a758",
+      "alpha": 255
+    },
+    {
+      "code": 204,
+      "label": "\u67c4\u72b6\u85b9\u8349\uff08Carex pediformis\uff09\u8349\u539f",
+      "color": "#c7a759",
+      "alpha": 255
+    },
+    {
+      "code": 205,
+      "label": "\u767d\u830e\u7ee2\u84bf\uff08Seriphidium terrae-albae=\u5730\u767d\u84bfArtemisia terrae-albae\uff09\u8352\u6f20",
+      "color": "#e49149",
+      "alpha": 255
+    },
+    {
+      "code": 206,
+      "label": "\u5c0f\u84ec\uff08Nanophyton erinaceum\uff09\u8352\u6f20",
+      "color": "#e4914a",
+      "alpha": 255
+    },
+    {
+      "code": 207,
+      "label": "\u82a8\u82a8\u8349\uff08Achnatherum splendens\uff09\u8349\u539f",
+      "color": "#c7a75a",
+      "alpha": 255
+    },
+    {
+      "code": 208,
+      "label": "\u82a6\u82c7\uff08Phragmites australis=Ph. communis\uff09\u8349\u7538\uff08\u4e13\u4e3a\u690d\u88ab\u5236\u56fe\uff09",
+      "color": "#69c34f",
+      "alpha": 255
+    },
+    {
+      "code": 209,
+      "label": "\u77ed\u82b1\u9488\u8305\uff08Stipa breviflora\uff09\u8352\u6f20\u8349\u539f",
+      "color": "#c7a75b",
+      "alpha": 255
+    },
+    {
+      "code": 210,
+      "label": "\u5408\u5934\u8349\uff08Sympegma regelii\uff09\u8352\u6f20",
+      "color": "#e4914b",
+      "alpha": 255
+    },
+    {
+      "code": 211,
+      "label": "\u534e\u5317\u7c73\u84bf\uff08Artemisia giraldii\uff09\u8349\u539f",
+      "color": "#d97872",
+      "alpha": 255
+    },
+    {
+      "code": 212,
+      "label": "\u767d\u83b2\u84bf\uff08Artemisia gmelinii\uff09\u8349\u539f",
+      "color": "#d97873",
+      "alpha": 255
+    },
+    {
+      "code": 213,
+      "label": "\u72d7\u5c3e\u8349\uff08Setaria viridis\uff09\u8349\u4e1b",
+      "color": "#d66db3",
+      "alpha": 255
+    },
+    {
+      "code": 214,
+      "label": "\u78b1\u97ed\uff08Allium polyrhizum\uff09\u8352\u6f20\u8349\u539f",
+      "color": "#67763e",
+      "alpha": 255
+    },
+    {
+      "code": 215,
+      "label": "\u5176\u4ed6\u85b9\u8349\uff08Carex spp.\uff09\u8349\u7538\u8349\u539f",
+      "color": "#69c44f",
+      "alpha": 255
+    },
+    {
+      "code": 216,
+      "label": "\u5c0f\u53f6\u7ae0\uff08Deyeuxia angustifolia=D. purpurea\uff09\u8349\u7538",
+      "color": "#c7a75c",
+      "alpha": 255
+    },
+    {
+      "code": 217,
+      "label": "\u767d\u7f8a\u8349\uff08Bothriochloa ischaemum\uff09\u8349\u7538\u8349\u539f",
+      "color": "#c7a75d",
+      "alpha": 255
+    },
+    {
+      "code": 218,
+      "label": "\u7cd9\u9690\u5b50\u8349\uff08Cleistogenes squarrosa\uff09\u8349\u539f",
+      "color": "#c7a75e",
+      "alpha": 255
+    },
+    {
+      "code": 219,
+      "label": "\u7ec6\u88c2\u53f6\u83b2\u84bf\uff08Artemisia gmelinii\uff09\u8349\u7538\u8349\u539f",
+      "color": "#d97874",
+      "alpha": 255
+    },
+    {
+      "code": 220,
+      "label": "\u7ebf\u53f6\u5d69\u8349\uff08Kobresia capillifolia\uff09\u8349\u7538",
+      "color": "#c7a75f",
+      "alpha": 255
+    },
+    {
+      "code": 221,
+      "label": "\u7f8a\u8305\uff08Festuca ovina\uff09\u8349\u539f\uff08\u4e13\u4e3a\u690d\u88ab\u5236\u56fe\uff09",
+      "color": "#c7a760",
+      "alpha": 255
+    },
+    {
+      "code": 222,
+      "label": "\u77ed\u82b1\u9488\u8305\uff08Stipa breviflora\uff09\u8349\u539f\uff08\u4e13\u4e3a\u690d\u88ab\u5236\u56fe\uff09",
+      "color": "#c7a761",
+      "alpha": 255
+    },
+    {
+      "code": 223,
+      "label": "\u5047\u6728\u8d3c\uff08Anabasis spp.\uff09\u8352\u6f20",
+      "color": "#e4914c",
+      "alpha": 255
+    },
+    {
+      "code": 224,
+      "label": "\u51b7\u84bf\uff08Artemisia frigida\uff09\u8349\u539f",
+      "color": "#d97875",
+      "alpha": 255
+    },
+    {
+      "code": 225,
+      "label": "\u5176\u4ed6\u85b9\u8349\uff08Carex spp.\uff09\u8349\u539f",
+      "color": "#69c54f",
+      "alpha": 255
+    },
+    {
+      "code": 226,
+      "label": "\u5176\u5b83\u5d69\u8349\uff08Kobresia spp.)\u5178\u578b\u8349\u7538\uff08\u4e13\u4e3a\u690d\u88ab\u5236\u56fe\uff09",
+      "color": "#c7a762",
+      "alpha": 255
+    },
+    {
+      "code": 227,
+      "label": "\u957f\u8292\u8349\uff08Stipa bungeana\uff09\u8349\u539f",
+      "color": "#c7a763",
+      "alpha": 255
+    },
+    {
+      "code": 228,
+      "label": "\u73cd\u73e0\u732a\u6bdb\u83dc\uff08Salsola passerina\uff09\u8352\u6f20",
+      "color": "#e4914d",
+      "alpha": 255
+    },
+    {
+      "code": 229,
+      "label": "\u7ee2\u84bf\uff08Seriphidium spp.\uff09\u8352\u6f20",
+      "color": "#e4914e",
+      "alpha": 255
+    },
+    {
+      "code": 230,
+      "label": "\u8d1d\u52a0\u5c14\u9488\u8305\uff08Stipa baikalensis\uff09\u8349\u7538\u8349\u539f",
+      "color": "#c7a764",
+      "alpha": 255
+    },
+    {
+      "code": 231,
+      "label": "\u9488\u8305\uff08Stipa capillata\uff09\u5178\u578b\u8349\u539f",
+      "color": "#c7a765",
+      "alpha": 255
+    },
+    {
+      "code": 232,
+      "label": "\u864e\u5c3e\u8349\uff08Chloris virgata\uff09\u8349\u539f",
+      "color": "#c7a766",
+      "alpha": 255
+    },
+    {
+      "code": 233,
+      "label": "\u76d0\u722a\u722a\uff08Kalidium foliatum\uff09\u8352\u6f20",
+      "color": "#e4914f",
+      "alpha": 255
+    },
+    {
+      "code": 234,
+      "label": "\u7f8a\u8349\uff08Leymus chinensis\uff09\u6742\u7c7b\u8349\u8349\u7538\u8349\u539f",
+      "color": "#69c64f",
+      "alpha": 255
+    },
+    {
+      "code": 235,
+      "label": "\u82a6\u82c7\uff08Phragmites australis\uff09\u76d0\u751f\u8349\u7538\uff08\u4e13\u4e3a\u5236\u56fe\uff0c\u5408\u5e76\u4e86\u539f479-482\uff09",
+      "color": "#69c74f",
+      "alpha": 255
+    },
+    {
+      "code": 236,
+      "label": "\u5927\u9488\u8305\uff08Stipa grandis\uff09\u8349\u539f",
+      "color": "#c7a767",
+      "alpha": 255
+    },
+    {
+      "code": 237,
+      "label": "\u5c0f\u9488\u8305\uff08Stipa klemenzii\uff09\u8352\u6f20\u8349\u539f",
+      "color": "#c7a768",
+      "alpha": 255
+    },
+    {
+      "code": 238,
+      "label": "\u6787\u6777\u67f4\uff08Reaumurea soongorica\uff09\u8352\u6f20",
+      "color": "#e49150",
+      "alpha": 255
+    },
+    {
+      "code": 239,
+      "label": "\u9488\u8305\uff08Stipa capillata\uff09\u8349\u539f\uff08\u4e13\u4e3a\u690d\u88ab\u5236\u56fe\uff09",
+      "color": "#c7a769",
+      "alpha": 255
+    },
+    {
+      "code": 240,
+      "label": "\u514b\u6c0f\u9488\u8305\uff08Stipa kryllovii\uff09\u8349\u539f",
+      "color": "#c7a76a",
+      "alpha": 255
+    },
+    {
+      "code": 241,
+      "label": "\u5176\u4ed6\u85b9\u8349\uff08Carex spp.\uff09\u8349\u7538\uff08\u4e13\u4e3a\u690d\u88ab\u5236\u56fe\uff09",
+      "color": "#69c84f",
+      "alpha": 255
+    },
+    {
+      "code": 242,
+      "label": "\u7f8a\u8349\uff08Leymus chinensis\uff09\u4e1b\u751f\u79be\u8349\u5178\u578b\u8349\u539f",
+      "color": "#69c94f",
+      "alpha": 255
+    }
+  ],
+  "style": "symbleEA.qml",
+  "mapping_status": "Labels and colors taken verbatim from QGIS symbleEA.qml",
+  "license": "Not supplied",
+  "observation_period": "Not supplied; filename date is not an observation period",
+  "query_resolution": "Display preview (4096 px wide), approximately 3 km; not the original 0.0045 degree raster"
+}

@@ -1,0 +1,32 @@
+{
+  "geographic_basemap": {
+    "name": "Natural Earth Admin 0 countries",
+    "version": "5.1.2",
+    "scale": "1:110 million",
+    "crs": "EPSG:4326",
+    "source": "https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_110m_admin_0_countries.geojson",
+    "license": "Public domain",
+    "purpose": "Geographic context only. Boundaries do not represent an institutional position."
+  },
+  "photography": {
+    "source": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b",
+    "license": "Unsplash License https://unsplash.com/license",
+    "purpose": "Illustrative landscape, geographic identity unverified. Not scientific evidence."
+  },
+  "engine": {
+    "name": "MapLibre GL JS",
+    "version": "5.6.2",
+    "source": "https://unpkg.com/maplibre-gl@5.6.2/dist/",
+    "license": "BSD-3-Clause"
+  },
+  "scenario_preview": {
+    "status": "Conceptual research questions only. No numerical estimates or predictions."
+  },
+  "classification": {
+    "access": "Static web preview (public deployment)",
+    "metadata": "public/data/classification.json",
+    "source": "Project GeoTIFF and QGIS symbleEA.qml",
+    "evidence": "Model classification",
+    "limitations": "Observation period, validation accuracy and reuse license not supplied. On-map query follows the ~3 km display preview, not the original raster pixel."
+  }
+}

@@ -22,7 +22,7 @@ http.createServer(async(req,res)=>{
     const localFiles={'/api/classification/image':['classification.png','image/png'],'/api/classification/metadata':['classification.json','application/json']};
     if(localFiles[pathname]){
       const [name,type]=localFiles[pathname];
-      const body=await readFile(resolve(root,'.local',name));
+      const body=await readFile(resolve(root,'public/data',name));
       res.writeHead(200,{'Content-Type':type,'Cache-Control':'no-store'}).end(body);return;
     }
     const file=resolve(root,'.'+(pathname==='/'?'/index.html':pathname));
