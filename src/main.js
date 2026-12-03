@@ -328,6 +328,10 @@ async function queryPreviewPixel(lng,lat){
  return code===undefined?{code:null,status:'unmapped'}:{code,status:'display_preview'};
 }
 
+// 天地图 tk 需在控制台申请并绑定部署域名；留空时回退到 Natural Earth 底图。
+const TIANDITU_TK='';
+const tiandituTiles=layer=>Array.from({length:8},(_,i)=>`https://t${i}.tianditu.gov.cn/${layer}_w/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=${layer}&STYLE=default&TILEMATRIXSET=w&FORMAT=tiles&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}&tk=${TIANDITU_TK}`);
+
 async function startMap(){
  try{
   const response=await fetch('public/data/classification.json');
@@ -337,10 +341,12 @@ async function startMap(){
   for(const entry of metadata.palette){const row=document.createElement('div');const swatch=document.createElement('i');swatch.style.background=entry.color;row.append(swatch,document.createTextNode(entry.code+' · '+entry.label));legend.append(row);}
   document.querySelector('#legend-search').addEventListener('input',e=>{const q=e.target.value.toLowerCase();for(const row of legend.children)row.hidden=!row.textContent.toLowerCase().includes(q);});
   if(!window.maplibregl)throw new Error('Map engine unavailable');
-  map=new maplibregl.Map({container:'map',center:regions.eurasia.center,zoom:2.2,maxZoom:10,attributionControl:false,style:{version:8,sources:{countries:{type:'geojson',data:'public/data/natural-earth-countries.geojson'}},layers:[{id:'water',type:'background',paint:{'background-color':'#14242d'}},{id:'land',type:'fill',source:'countries',paint:{'fill-color':'#37484c'}},{id:'boundaries',type:'line',source:'countries',paint:{'line-color':'#94a7a8','line-width':.6,'line-opacity':.37}}]}});
+  const attribution=TIANDITU_TK?'天地图 · 项目分类':'Natural Earth · Project classification';
+  const style=TIANDITU_TK?{version:8,sources:{'tdt-base':{type:'raster',tiles:tiandituTiles('vec'),tileSize:256},'tdt-anno':{type:'raster',tiles:tiandituTiles('cva'),tileSize:256}},layers:[{id:'background',type:'background',paint:{'background-color':'#dde5e8'}},{id:'tdt-base',type:'raster',source:'tdt-base'},{id:'boundaries',type:'raster',source:'tdt-anno'}]}:{version:8,sources:{countries:{type:'geojson',data:'public/data/natural-earth-countries.geojson'}},layers:[{id:'water',type:'background',paint:{'background-color':'#14242d'}},{id:'land',type:'fill',source:'countries',paint:{'fill-color':'#37484c'}},{id:'boundaries',type:'line',source:'countries',paint:{'line-color':'#94a7a8','line-width':.6,'line-opacity':.37}}]};
+  map=new maplibregl.Map({container:'map',center:regions.eurasia.center,zoom:2.2,maxZoom:10,attributionControl:false,style});
   enableAtlasWheelHandoff();
   map.addControl(new maplibregl.NavigationControl({showCompass:false}));
-  map.addControl(new maplibregl.AttributionControl({customAttribution:'Natural Earth · Project classification',compact:true}));
+  map.addControl(new maplibregl.AttributionControl({customAttribution:attribution,compact:true}));
   map.on('error',()=>{status.textContent='A map resource could not load. Reload to retry.';});
   map.on('load',()=>{
    const [west,south,east,north]=metadata.bounds;
